@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Sekolah</title>
+    <link rel="shortcut icon" href="images/kodein.jpeg" type="image/x-icon">
+</head>
+<body>
+    <center>
+    <div>   
+    <h3>Profil Sekolah</h3>
+    <h6>Sekolah Menengah Keatas</h6>
+    <img src="images/KOlah.jpeg" alt="Gambar sekolah" width="300px" height="300px">
+    <p>Gambar Gedung Sekolah</p>
+    </div>
+<div>
+    <h4>Tentang Sekolah</h4>
+    <p>Visi</p>
+    <p>Menjadi lembaga pendidikan terbaik bertaraf internasional untuk mencetak generasi muda yang proffesional, amanah dan siap bersaing</p>
+    <p>Misi</p>
+    <ul>
+        <li>Menghasilkan lulusan yang memiliki berbagai skill dalam bidang IT.</li>
+        <li>Menghasilkan lulusan yang berakhlak mulia dan berwawasan global.</li>
+        <li>Menghasilkan lulusan yang mampu bersaing di dunia kerja maupun dunia usaha  secara mandiri.</li>
+        <li>Mengembangkan keterampilan IT peserta didik engan metode ‘learning by project’</li>
+        <div> 
+            <table>
+                <tr>
+                    <td>
+                        <p>Fasilitas</p>
+                        <ul>
+                            <li>Ruang Kelas AC</li>
+                            <li>Laboratorium Komputer</li>
+                            <li>Perpustakaan</li>
+                            <li>Ruang Multimedia</li>
+                            <li>Ruang UKS</li>
+                            <li>Lapangan Olahraga</li>
+                        </ul>   
+                        <p>Prestasi</p>
+                        <ol>
+                            <li>Juara 1 Lomba Cerdas Cermat Tingkat Kota (2019)</li>
+                            <li>Juara 2 Lomba Futsal Antar Sekolah (2020)</li>
+                            <li>Juara Harapan 1 Lomba Karya Tulis Ilmiah (2021)</li>
+                            <li>Juara 3 Lomba Debat Bahasa Inggris (2022)</li>
+                        </ol>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div>
+            <table border="1">
+                <tr>
+                    <th>No</th>
+                    <th>Nama</th>
+                    <th>Kelas</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>reyhan</td>
+                    <td>XI RPL 1</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>ahmad</td>
+                    <td>XI RPL 2</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>sule</td>
+                    <td>XI RPL 3</td>
+                </tr>
+            </table>
+
+        </div>
+
+        </center>
+        <div>
+            <h2>Formulir pendaftaran</h2>
+            <form action="proses.php" method="post">
+                <label for="nama">Nama Lengkap:</label><br>
+                <input type="text" id="nama" name="nama" required><br>
+                <label for="email">email:</label><br>
+                <input type="text" id="email" name="email" required><br><br>
+                <p>pilih jurusan <select>
+                    <option value="RPL">Rekayasa Perangkat Lunak</option>
+                    <option value="TKJ">Teknik Komputer dan Jaringan</option>
+                    <option value="MM">Multimedia</option>
+                    <option value="BC">Broadcasting</option>
+                </select></p>
+                <p>pesan</p>
+                <textarea name="pesan" rows="5" cols="30"></textarea><br><br>
+                <input type="submit" value="kirim">
+        </div>
+</body>
+</html>
